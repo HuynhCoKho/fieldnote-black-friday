@@ -1,0 +1,7 @@
+{
+  "name": "fieldnote-black-friday",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node serve.ts --port 8098", "test": "node --test tests/logic.test.mjs", "package": "node main.ts" }
+}

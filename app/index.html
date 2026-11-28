@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173b36" />
+    <meta name="description" content="Black Friday prices with the store, price check, and comparison evidence out in the open." />
+    <title>Fieldnote — Black Friday, checked</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#deals">Skip to checked deals</a>
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="Fieldnote home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M5 7.5h24l10 10v19H5z" fill="currentColor"/><path d="M29 7.5v10h10M11 24h22M11 30h15" fill="none" stroke="#f5f2e9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>fieldnote</strong><small>the deal field guide</small></span>
+      </a>
+      <div class="masthead-right">
+        <span class="open-note"><span class="live-dot" aria-hidden="true"></span>Checked 28 Nov 2026</span>
+        <a class="masthead-link" href="#method">How we check</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="issue-line"><span>BLACK FRIDAY / 2026</span><span class="issue-rule"></span><span>FIELD GUIDE 01</span></p>
+          <h1 id="hero-title">A sale is only<br /><em>half the story.</em></h1>
+          <p class="hero-deck">Good prices, with the store’s comparison and the receipt behind each one. No mystery math. No “lowest ever” guesses.</p>
+          <a class="hero-cta" href="#deals">Read the price tags <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-ticket"><span class="ticket-top">PRICE CHECK / 001</span><span class="ticket-word">GOOD<br />DEAL?</span><span class="ticket-check">SHOW THE WORK <b>↗</b></span><span class="ticket-hole"></span></div>
+          <span class="orbit-note note-a">sale price</span><span class="orbit-note note-b">usual price?</span>
+          <span class="hero-spark spark-a">✳</span><span class="hero-spark spark-b">✳</span>
+        </div>
+        <div class="hero-foot"><span>01 — Every price has a source</span><span>02 — Every comparator is labelled</span><span>03 — Your filters stay on this device</span></div>
+      </section>
+
+      <section class="quick-read" aria-label="Deal board summary">
+        <div class="quick-read-label"><span class="quick-read-icon" aria-hidden="true">✳</span><span>THE BOARD<br /><b>AT A GLANCE</b></span></div>
+        <div class="quick-stat"><strong id="stat-count">—</strong><span>checked prices</span></div>
+        <div class="quick-stat"><strong id="stat-best">—</strong><span>largest listed saving</span></div>
+        <div class="quick-stat"><strong id="stat-stores">—</strong><span>retailers</span></div>
+        <div class="quick-read-asof"><span class="asof-mark"></span><span>Latest check<br /><strong id="stat-updated">—</strong></span></div>
+      </section>
+
+      <section class="board" id="deals" aria-labelledby="board-title">
+        <div class="board-intro">
+          <div><p class="section-kicker">THE PRICE BOARD <span aria-hidden="true">✳</span></p><h2 id="board-title">Worth a closer look.</h2></div>
+          <p class="board-caption">Store-listed sale prices, lined up with the reference price each retailer showed when we checked.</p>
+        </div>
+
+        <form class="filter-panel" id="filters" role="search" aria-label="Find deals">
+          <label class="search-field"><span class="search-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="8.8" cy="8.8" r="5.8"/><path d="m13.2 13.2 4 4"/></svg></span><span class="sr-only">Search products, brands, or stores</span><input id="search" type="search" placeholder="Search products, brands, stores" autocomplete="off" /></label>
+          <label class="select-field"><span>Category</span><select id="category"><option value="all">All categories</option></select></label>
+          <label class="select-field"><span>Store</span><select id="store"><option value="all">All stores</option></select></label>
+          <label class="select-field discount-select"><span>Minimum off</span><select id="min-discount"><option value="0">Any markdown</option><option value="20">20% or more</option><option value="35">35% or more</option><option value="50">50% or more</option></select></label>
+          <label class="sort-field"><span>Sort by</span><select id="sort"><option value="discount">Biggest cut</option><option value="savings">Most dollars saved</option><option value="price">Lowest price</option><option value="checked">Recently checked</option></select></label>
+          <button class="clear-button" type="reset" id="clear-filters">Clear</button>
+        </form>
+
+        <div class="result-line"><p id="result-count" aria-live="polite">Checking the board…</p><p class="result-explainer">A crossed-out price is the retailer’s comparator.</p></div>
+        <div id="deal-grid" class="deal-grid" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>No matching price tags.</h3><p>Try a different word or clear one of the filters to widen the search.</p><button class="empty-reset" type="button" id="empty-reset">Show every deal</button></div>
+      </section>
+
+      <section class="method" id="method" aria-labelledby="method-title">
+        <div class="method-heading"><span class="method-symbol" aria-hidden="true">✳</span><div><p class="section-kicker">A NOTE IN THE MARGIN</p><h2 id="method-title">What “good deal” means here.</h2></div></div>
+        <div class="method-columns">
+          <article><span class="method-number">01</span><h3>We show the receipt.</h3><p>Every listing links to the store’s product page and a deal page or retailer announcement. The check time is attached to the price, not buried in a footnote.</p></article>
+          <article><span class="method-number">02</span><h3>We don’t call a record low.</h3><p>Stores set the “regular”, “was”, or “comparable value” figure. We calculate the arithmetic from that claim; we have not independently checked long-term price history.</p></article>
+          <article><span class="method-number">03</span><h3>Details change the deal.</h3><p>Color, bundle contents, model year, seller, stock, and location can change what you get. Read each note and confirm the exact item at checkout.</p></article>
+        </div>
+        <div class="method-foot"><span>Fieldnote / prices checked 28 Nov 2026</span><span>Static guide · search and filters work offline</span></div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="footer-brand" href="./">fieldnote</a><p>A clearer read on the sale tag.</p><a href="#hero-title" class="back-top">Back to the top ↑</a></footer>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

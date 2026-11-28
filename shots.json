@@ -1,0 +1,9 @@
+{
+  "screenshots": [
+    {"file":"1-overview.jpg","viewport":{"width":1280,"height":1280},"view":"Default board and first row"},
+    {"file":"2-filtered.jpg","viewport":{"width":1280,"height":960},"view":"Computers category, lowest price first"},
+    {"file":"3-price-check.jpg","viewport":{"width":1280,"height":960},"view":"Price-check dialog with retailer evidence"},
+    {"file":"4-phone.jpg","viewport":{"width":390,"height":1100},"view":"Phone layout at the price board"}
+  ],
+  "capture":"Unedited Chrome headless screenshots; original schematic category illustrations in the app"
+}
